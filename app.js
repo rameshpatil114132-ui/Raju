@@ -176,4 +176,16 @@ function showHistory() {
 
 document.getElementById("startBtn").onclick = startQuiz;
 
-loadQuestions();
+loadQuestions();// Register Service Worker for Offline Support
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker
+      .register("./sw.js")
+      .then(() => {
+        console.log("GPSTR Quiz Offline Support Enabled");
+      })
+      .catch((error) => {
+        console.error("Service Worker Error:", error);
+      });
+  });
+}
