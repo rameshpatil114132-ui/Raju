@@ -1,0 +1,388 @@
+
+[
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ದತ್ತಾಂಶದ ಸರಾಸರಿ 20 ಮತ್ತು ವೀಕ್ಷಣೆಗಳ ಸಂಖ್ಯೆ 5 ಆಗಿದ್ದರೆ, ಅವುಗಳ ಮೊತ್ತ ಎಷ್ಟು?",
+    "question_en": "If the mean of a data set is 20 and the number of observations is 5, what is their sum?",
+    "options_kn": ["25", "100", "15", "50"],
+    "options_en": ["25", "100", "15", "50"],
+    "answer": 1,
+    "explanation_kn": "ಸರಾಸರಿ = ವೀಕ್ಷಣೆಗಳ ಮೊತ್ತ / ವೀಕ್ಷಣೆಗಳ ಸಂಖ್ಯೆ. ಆದ್ದರಿಂದ ಮೊತ್ತ = 20 × 5 = 100.",
+    "explanation_en": "Mean = Sum of observations / Number of observations. Therefore, sum = 20 × 5 = 100."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "x² - 5x + 6 = 0 ಸಮೀಕರಣದ ಮೂಲಗಳು ಯಾವುವು?",
+    "question_en": "What are the roots of x² - 5x + 6 = 0?",
+    "options_kn": ["1, 6", "2, 3", "-2, -3", "1, 5"],
+    "options_en": ["1, 6", "2, 3", "-2, -3", "1, 5"],
+    "answer": 1,
+    "explanation_kn": "x² - 5x + 6 = (x - 2)(x - 3). ಆದ್ದರಿಂದ ಮೂಲಗಳು 2 ಮತ್ತು 3.",
+    "explanation_en": "Factorising gives (x - 2)(x - 3) = 0. Hence roots are 2 and 3."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ವೃತ್ತದ ತ್ರಿಜ್ಯವನ್ನು ದ್ವಿಗುಣಗೊಳಿಸಿದರೆ ಅದರ ವಿಸ್ತೀರ್ಣ ಎಷ್ಟು ಪಟ್ಟು ಹೆಚ್ಚಾಗುತ್ತದೆ?",
+    "question_en": "If the radius of a circle is doubled, how many times does its area increase?",
+    "options_kn": ["2 ಪಟ್ಟು", "3 ಪಟ್ಟು", "4 ಪಟ್ಟು", "8 ಪಟ್ಟು"],
+    "options_en": ["2 times", "3 times", "4 times", "8 times"],
+    "answer": 2,
+    "explanation_kn": "ವಿಸ್ತೀರ್ಣ = πr². ತ್ರಿಜ್ಯ 2r ಆದರೆ ವಿಸ್ತೀರ್ಣ = 4πr². ಆದ್ದರಿಂದ 4 ಪಟ್ಟು.",
+    "explanation_en": "Area = πr². Replacing r by 2r gives 4πr², which is four times the original area."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಎರಡು ಸಮಾನಾಂತರ ರೇಖೆಗಳನ್ನು ಒಂದು ಛೇದಕವು ಛೇದಿಸಿದಾಗ ಅನುರೂಪ ಕೋನಗಳು ಹೇಗಿರುತ್ತವೆ?",
+    "question_en": "When a transversal cuts two parallel lines, how are corresponding angles related?",
+    "options_kn": ["ಪೂರಕ", "ಸಮಾನ", "ಲಂಬಕೋನ", "ವಿಷಮ"],
+    "options_en": ["Supplementary", "Equal", "Right angles", "Unequal"],
+    "answer": 1,
+    "explanation_kn": "ಸಮಾನಾಂತರ ರೇಖೆಗಳನ್ನು ಛೇದಕವು ಛೇದಿಸಿದಾಗ ಅನುರೂಪ ಕೋನಗಳು ಸಮವಾಗಿರುತ್ತವೆ.",
+    "explanation_en": "Corresponding angles are equal when a transversal intersects parallel lines."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ವರ್ಗದ ವಿಸ್ತೀರ್ಣ 144 ಚ.ಸೆಂ.ಮೀ. ಆಗಿದ್ದರೆ ಅದರ ಕರ್ಣದ ಉದ್ದ ಎಷ್ಟು?",
+    "question_en": "If the area of a square is 144 cm², what is the length of its diagonal?",
+    "options_kn": ["12 ಸೆಂ.ಮೀ.", "12√2 ಸೆಂ.ಮೀ.", "24 ಸೆಂ.ಮೀ.", "6√2 ಸೆಂ.ಮೀ."],
+    "options_en": ["12 cm", "12√2 cm", "24 cm", "6√2 cm"],
+    "answer": 1,
+    "explanation_kn": "ಬಾಹು = √144 = 12. ಕರ್ಣ = ಬಾಹು × √2 = 12√2 ಸೆಂ.ಮೀ.",
+    "explanation_en": "Side = √144 = 12 cm. Diagonal = side × √2 = 12√2 cm."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "sin 30° + cos 60° ಇದರ ಬೆಲೆ ಎಷ್ಟು?",
+    "question_en": "What is the value of sin 30° + cos 60°?",
+    "options_kn": ["0", "1/2", "1", "√3"],
+    "options_en": ["0", "1/2", "1", "√3"],
+    "answer": 2,
+    "explanation_kn": "sin 30° = 1/2 ಮತ್ತು cos 60° = 1/2. ಮೊತ್ತ = 1.",
+    "explanation_en": "sin 30° = 1/2 and cos 60° = 1/2. Their sum is 1."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ದತ್ತಾಂಶದಲ್ಲಿ 2, 3, 3, 4, 5, 3, 6 ಇದ್ದರೆ ಬಹುಲಕ ಯಾವುದು?",
+    "question_en": "Find the mode of the data: 2, 3, 3, 4, 5, 3, 6.",
+    "options_kn": ["2", "3", "4", "5"],
+    "options_en": ["2", "3", "4", "5"],
+    "answer": 1,
+    "explanation_kn": "ಅತಿ ಹೆಚ್ಚು ಬಾರಿ ಬರುವ ಮೌಲ್ಯವೇ ಬಹುಲಕ. ಇಲ್ಲಿ 3 ಮೂರು ಬಾರಿ ಬಂದಿದೆ.",
+    "explanation_en": "The mode is the value occurring most frequently. Here, 3 occurs three times."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ಕಾಯದ ಘನಫಲ 125 ಘನ ಸೆಂ.ಮೀ. ಇದ್ದರೆ ಅದು ಘನವಾಗಿದ್ದಾಗ ಅದರ ಬಾಹು ಎಷ್ಟು?",
+    "question_en": "A cube has a volume of 125 cm³. Find its side length.",
+    "options_kn": ["5 ಸೆಂ.ಮೀ.", "25 ಸೆಂ.ಮೀ.", "10 ಸೆಂ.ಮೀ.", "15 ಸೆಂ.ಮೀ."],
+    "options_en": ["5 cm", "25 cm", "10 cm", "15 cm"],
+    "answer": 0,
+    "explanation_kn": "ಘನಫಲ = a³. ಆದ್ದರಿಂದ a = ∛125 = 5 ಸೆಂ.ಮೀ.",
+    "explanation_en": "Volume of cube = a³. Therefore, a = ∛125 = 5 cm."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ನಾಣ್ಯವನ್ನು ಒಮ್ಮೆ ಎಸೆದಾಗ ತಲೆ ಬರುವ ಸಂಭವನೀಯತೆ ಎಷ್ಟು?",
+    "question_en": "What is the probability of getting a head when a coin is tossed once?",
+    "options_kn": ["0", "1/4", "1/2", "1"],
+    "options_en": ["0", "1/4", "1/2", "1"],
+    "answer": 2,
+    "explanation_kn": "ಒಟ್ಟು ಎರಡು ಸಮಾನ ಸಾಧ್ಯ ಫಲಿತಾಂಶಗಳಿವೆ. ಅನುಕೂಲಕರ ಫಲಿತಾಂಶ ಒಂದು. ಆದ್ದರಿಂದ ಸಂಭವನೀಯತೆ = 1/2.",
+    "explanation_en": "There are two equally likely outcomes and one favourable outcome. Probability = 1/2."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "2x + 3 = 11 ಆಗಿದ್ದರೆ x ನ ಬೆಲೆ ಎಷ್ಟು?",
+    "question_en": "If 2x + 3 = 11, find x.",
+    "options_kn": ["2", "3", "4", "5"],
+    "options_en": ["2", "3", "4", "5"],
+    "answer": 2,
+    "explanation_kn": "2x = 11 - 3 = 8. ಆದ್ದರಿಂದ x = 4.",
+    "explanation_en": "2x = 11 - 3 = 8. Hence x = 4."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ತ್ರಿಭುಜದ ಮೂರು ಕೋನಗಳ ಮೊತ್ತ ಎಷ್ಟು?",
+    "question_en": "What is the sum of the interior angles of a triangle?",
+    "options_kn": ["90°", "180°", "270°", "360°"],
+    "options_en": ["90°", "180°", "270°", "360°"],
+    "answer": 1,
+    "explanation_kn": "ಯೂಕ್ಲಿಡಿಯನ್ ಜ್ಯಾಮಿತಿಯಲ್ಲಿ ತ್ರಿಭುಜದ ಒಳಕೋನಗಳ ಮೊತ್ತ 180°.",
+    "explanation_en": "In Euclidean geometry, the sum of the interior angles of a triangle is 180°."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಅಂಕಗಣಿತದ ಮೂಲಭೂತ ಪ್ರಮೇಯದ ಪ್ರಕಾರ ಪ್ರತಿಯೊಂದು 1 ಕ್ಕಿಂತ ದೊಡ್ಡ ಪೂರ್ಣಾಂಕವನ್ನು ಯಾವುದಾಗಿ ವ್ಯಕ್ತಪಡಿಸಬಹುದು?",
+    "question_en": "According to the Fundamental Theorem of Arithmetic, every integer greater than 1 can be expressed as what?",
+    "options_kn": ["ಅವಿಭಾಜ್ಯ ಸಂಖ್ಯೆಗಳ ಗುಣಲಬ್ಧ", "ಅವಿಭಾಜ್ಯ ಸಂಖ್ಯೆಗಳ ಮೊತ್ತ ಮಾತ್ರ", "ಬೆಸ ಸಂಖ್ಯೆಗಳ ಗುಣಲಬ್ಧ", "ಸಮ ಸಂಖ್ಯೆಗಳ ಮೊತ್ತ"],
+    "options_en": ["Product of primes", "Sum of primes only", "Product of odd numbers", "Sum of even numbers"],
+    "answer": 0,
+    "explanation_kn": "ಪ್ರತಿಯೊಂದು 1 ಕ್ಕಿಂತ ದೊಡ್ಡ ಪೂರ್ಣಾಂಕವನ್ನು ಅವಿಭಾಜ್ಯ ಸಂಖ್ಯೆಗಳ ಗುಣಲಬ್ಧವಾಗಿ ಅನನ್ಯ ರೀತಿಯಲ್ಲಿ ವ್ಯಕ್ತಪಡಿಸಬಹುದು.",
+    "explanation_en": "Every integer greater than 1 has a unique prime factorisation, apart from the order of factors."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಎರಡು ಸಂಖ್ಯೆಗಳ ಮಹತ್ತಮ ಸಾಮಾನ್ಯ ಅಪವರ್ತನ 6 ಮತ್ತು ಲಘುತಮ ಸಾಮಾನ್ಯ ಗುಣಾಕಾರ 72 ಆಗಿದ್ದರೆ, ಅವುಗಳ ಗುಣಲಬ್ಧ ಎಷ್ಟು?",
+    "question_en": "If the HCF of two numbers is 6 and their LCM is 72, what is their product?",
+    "options_kn": ["78", "432", "12", "216"],
+    "options_en": ["78", "432", "12", "216"],
+    "answer": 1,
+    "explanation_kn": "ಎರಡು ಸಂಖ್ಯೆಗಳ ಗುಣಲಬ್ಧ = ಅವುಗಳ HCF × LCM = 6 × 72 = 432.",
+    "explanation_en": "Product of two numbers = HCF × LCM = 6 × 72 = 432."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ವೃತ್ತದ ಕೇಂದ್ರದಲ್ಲಿ 90° ಕೋನವನ್ನು ಉಂಟುಮಾಡುವ ಚಾಪವು ಪೂರ್ಣ ಪರಿಧಿಯ ಎಷ್ಟು ಭಾಗ?",
+    "question_en": "What fraction of the circumference is an arc subtending 90° at the centre?",
+    "options_kn": ["1/2", "1/3", "1/4", "1/6"],
+    "options_en": ["1/2", "1/3", "1/4", "1/6"],
+    "answer": 2,
+    "explanation_kn": "ಚಾಪದ ಭಾಗ = 90°/360° = 1/4.",
+    "explanation_en": "Fraction of circumference = 90°/360° = 1/4."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "2, 4, 6, 8, 10 ಗಳ ಮಧ್ಯಕ ಎಷ್ಟು?",
+    "question_en": "Find the median of 2, 4, 6, 8, 10.",
+    "options_kn": ["4", "5", "6", "8"],
+    "options_en": ["4", "5", "6", "8"],
+    "answer": 2,
+    "explanation_kn": "ಐದು ಕ್ರಮಬದ್ಧ ಮೌಲ್ಯಗಳಲ್ಲಿ ಮಧ್ಯದಲ್ಲಿರುವ ಮೌಲ್ಯ 6.",
+    "explanation_en": "The middle value of the five ordered observations is 6."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ಸರಳ ರೇಖೆಯ ಇಳಿಜಾರು 2 ಮತ್ತು ಅದು y-ಅಕ್ಷವನ್ನು 3 ರಲ್ಲಿ ಛೇದಿಸಿದರೆ ಅದರ ಸಮೀಕರಣ ಯಾವುದು?",
+    "question_en": "A straight line has slope 2 and y-intercept 3. What is its equation?",
+    "options_kn": ["y = 2x + 3", "y = 3x + 2", "y = 2x - 3", "y = x + 3"],
+    "options_en": ["y = 2x + 3", "y = 3x + 2", "y = 2x - 3", "y = x + 3"],
+    "answer": 0,
+    "explanation_kn": "ಇಳಿಜಾರು-ಛೇದಕ ರೂಪ y = mx + c. ಇಲ್ಲಿ m = 2 ಮತ್ತು c = 3.",
+    "explanation_en": "Slope-intercept form is y = mx + c. Here m = 2 and c = 3."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ಶಂಕುವಿನ ತ್ರಿಜ್ಯ 3 ಸೆಂ.ಮೀ. ಮತ್ತು ಎತ್ತರ 4 ಸೆಂ.ಮೀ. ಆಗಿದ್ದರೆ ಓರೆ ಎತ್ತರ ಎಷ್ಟು?",
+    "question_en": "A cone has radius 3 cm and height 4 cm. Find its slant height.",
+    "options_kn": ["3 ಸೆಂ.ಮೀ.", "4 ಸೆಂ.ಮೀ.", "5 ಸೆಂ.ಮೀ.", "7 ಸೆಂ.ಮೀ."],
+    "options_en": ["3 cm", "4 cm", "5 cm", "7 cm"],
+    "answer": 2,
+    "explanation_kn": "ಓರೆ ಎತ್ತರ l = √(r² + h²) = √(9 + 16) = 5 ಸೆಂ.ಮೀ.",
+    "explanation_en": "Slant height l = √(r² + h²) = √(9 + 16) = 5 cm."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "3, 5, 7, 9, 11 ದತ್ತಾಂಶದ ವ್ಯಾಪ್ತಿ ಎಷ್ಟು?",
+    "question_en": "Find the range of the data 3, 5, 7, 9, 11.",
+    "options_kn": ["5", "8", "9", "14"],
+    "options_en": ["5", "8", "9", "14"],
+    "answer": 1,
+    "explanation_kn": "ವ್ಯಾಪ್ತಿ = ಗರಿಷ್ಠ ಮೌಲ್ಯ - ಕನಿಷ್ಠ ಮೌಲ್ಯ = 11 - 3 = 8.",
+    "explanation_en": "Range = Maximum value - Minimum value = 11 - 3 = 8."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ಸಮಾಂತರ ಶ್ರೇಣಿಯ ಮೊದಲ ಪದ 5 ಮತ್ತು ಸಾಮಾನ್ಯ ವ್ಯತ್ಯಾಸ 3 ಆಗಿದ್ದರೆ 10ನೇ ಪದ ಎಷ್ಟು?",
+    "question_en": "An arithmetic progression has first term 5 and common difference 3. Find the 10th term.",
+    "options_kn": ["29", "30", "32", "35"],
+    "options_en": ["29", "30", "32", "35"],
+    "answer": 2,
+    "explanation_kn": "aₙ = a + (n - 1)d = 5 + 9 × 3 = 32.",
+    "explanation_en": "aₙ = a + (n - 1)d = 5 + 9 × 3 = 32."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಶೂನ್ಯವಲ್ಲದ ಎರಡು ಸದಿಶಗಳ ಡಾಟ್ ಗುಣಲಬ್ಧ ಶೂನ್ಯವಾಗಿದ್ದರೆ ಅವುಗಳ ನಡುವಿನ ಕೋನ ಎಷ್ಟು?",
+    "question_en": "If the dot product of two non-zero vectors is zero, what is the angle between them?",
+    "options_kn": ["0°", "45°", "90°", "180°"],
+    "options_en": ["0°", "45°", "90°", "180°"],
+    "answer": 2,
+    "explanation_kn": "A·B = |A||B|cosθ. ಡಾಟ್ ಗುಣಲಬ್ಧ ಶೂನ್ಯವಾದ್ದರಿಂದ cosθ = 0; ಆದ್ದರಿಂದ θ = 90°.",
+    "explanation_en": "A·B = |A||B|cosθ. Since the dot product is zero, cosθ = 0 and θ = 90°."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ದ್ವಿಘಾತ ಸಮೀಕರಣದ ವಿವೇಚಕ ಶೂನ್ಯವಾಗಿದ್ದರೆ ಅದರ ಮೂಲಗಳ ಸ್ವರೂಪವೇನು?",
+    "question_en": "What is the nature of the roots of a quadratic equation when its discriminant is zero?",
+    "options_kn": ["ಎರಡು ವಿಭಿನ್ನ ನೈಜ ಮೂಲಗಳು", "ಸಮಾನ ನೈಜ ಮೂಲಗಳು", "ನೈಜ ಮೂಲಗಳಿಲ್ಲ", "ಕಲ್ಪಿತ ಮೂಲಗಳು ಮಾತ್ರ"],
+    "options_en": ["Two distinct real roots", "Equal real roots", "No real roots", "Only imaginary roots"],
+    "answer": 1,
+    "explanation_kn": "D = b² - 4ac. D = 0 ಆದಾಗ ಎರಡು ಸಮಾನ ನೈಜ ಮೂಲಗಳು ದೊರೆಯುತ್ತವೆ.",
+    "explanation_en": "When D = b² - 4ac = 0, the quadratic equation has two equal real roots."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ವರ್ಗಮೂಲದ ಮೌಲ್ಯ √0.0081 ಎಷ್ಟು?",
+    "question_en": "Find the value of √0.0081.",
+    "options_kn": ["0.9", "0.09", "0.009", "0.81"],
+    "options_en": ["0.9", "0.09", "0.009", "0.81"],
+    "answer": 1,
+    "explanation_kn": "0.09 × 0.09 = 0.0081. ಆದ್ದರಿಂದ √0.0081 = 0.09.",
+    "explanation_en": "Since 0.09 × 0.09 = 0.0081, the square root is 0.09."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ಆಯತದ ಉದ್ದ 12 ಸೆಂ.ಮೀ. ಮತ್ತು ಅಗಲ 5 ಸೆಂ.ಮೀ. ಆಗಿದ್ದರೆ ಕರ್ಣ ಎಷ್ಟು?",
+    "question_en": "A rectangle has length 12 cm and width 5 cm. Find its diagonal.",
+    "options_kn": ["13 ಸೆಂ.ಮೀ.", "15 ಸೆಂ.ಮೀ.", "17 ಸೆಂ.ಮೀ.", "10 ಸೆಂ.ಮೀ."],
+    "options_en": ["13 cm", "15 cm", "17 cm", "10 cm"],
+    "answer": 0,
+    "explanation_kn": "ಪೈಥಾಗರಸ್ ಪ್ರಮೇಯದಂತೆ ಕರ್ಣ = √(12² + 5²) = √169 = 13 ಸೆಂ.ಮೀ.",
+    "explanation_en": "By Pythagoras' theorem, diagonal = √(12² + 5²) = √169 = 13 cm."
+  },
+  {
+    "subject": "Mathematics / ಗಣಿತ",
+    "question_kn": "ಒಂದು ಮ್ಯಾಟ್ರಿಕ್ಸ್‌ನ ನಿರ್ಧಾರಕದ ಮೌಲ್ಯ ಶೂನ್ಯವಾಗಿದ್ದರೆ ಆ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಯಾವುದು?",
+    "question_en": "What is a matrix called if its determinant is zero?",
+    "options_kn": ["ಏಕ ಮ್ಯಾಟ್ರಿಕ್ಸ್", "ಏಕವಲ್ಲದ ಮ್ಯಾಟ್ರಿಕ್ಸ್", "ಶೂನ್ಯ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಮಾತ್ರ", "ವಿಕರ್ಣ ಮ್ಯಾಟ್ರಿಕ್ಸ್"],
+    "options_en": ["Identity matrix", "Singular matrix", "Only zero matrix", "Diagonal matrix"],
+    "answer": 1,
+    "explanation_kn": "ನಿರ್ಧಾರಕ ಶೂನ್ಯವಾಗಿರುವ ಚೌಕ ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಅನ್ನು ಏಕವಲ್ಲದ (Singular) ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಎನ್ನುತ್ತಾರೆ.",
+    "explanation_en": "A square matrix with determinant zero is called a singular matrix."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ಬಲದ SI ಏಕಮಾನ ಯಾವುದು?",
+    "question_en": "What is the SI unit of force?",
+    "options_kn": ["ಜೌಲ್", "ನ್ಯೂಟನ್", "ವ್ಯಾಟ್", "ಪಾಸ್ಕಲ್"],
+    "options_en": ["Joule", "Newton", "Watt", "Pascal"],
+    "answer": 1,
+    "explanation_kn": "ಬಲದ SI ಏಕಮಾನ ನ್ಯೂಟನ್ (N). F = ma.",
+    "explanation_en": "The SI unit of force is Newton (N). F = ma."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ಶೂನ್ಯ ಆರಂಭಿಕ ವೇಗದಿಂದ ಒಂದು ವಸ್ತುವು 2 m/s² ವೇಗೋತ್ಕರ್ಷದಿಂದ 5 ಸೆಕೆಂಡು ಚಲಿಸಿದರೆ ಅಂತಿಮ ವೇಗ ಎಷ್ಟು?",
+    "question_en": "An object starts from rest and accelerates at 2 m/s² for 5 seconds. Find its final velocity.",
+    "options_kn": ["5 m/s", "10 m/s", "15 m/s", "20 m/s"],
+    "options_en": ["5 m/s", "10 m/s", "15 m/s", "20 m/s"],
+    "answer": 1,
+    "explanation_kn": "v = u + at = 0 + 2 × 5 = 10 m/s.",
+    "explanation_en": "Using v = u + at, v = 0 + 2 × 5 = 10 m/s."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ವಿದ್ಯುತ್ ಪ್ರತಿರೋಧದ SI ಏಕಮಾನ ಯಾವುದು?",
+    "question_en": "What is the SI unit of electrical resistance?",
+    "options_kn": ["ವೋಲ್ಟ್", "ಆಂಪಿಯರ್", "ಓಮ್", "ಕೂಲಾಂಬ್"],
+    "options_en": ["Volt", "Ampere", "Ohm", "Coulomb"],
+    "answer": 2,
+    "explanation_kn": "ವಿದ್ಯುತ್ ಪ್ರತಿರೋಧದ SI ಏಕಮಾನ ಓಮ್ (Ω).",
+    "explanation_en": "The SI unit of electrical resistance is the ohm (Ω)."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ನಿರ್ವಾತದಲ್ಲಿ ಬೆಳಕಿನ ವೇಗ ಸುಮಾರು ಎಷ್ಟು?",
+    "question_en": "What is the approximate speed of light in vacuum?",
+    "options_kn": ["3 × 10⁶ m/s", "3 × 10⁸ m/s", "3 × 10⁵ m/s", "3 × 10¹⁰ m/s"],
+    "options_en": ["3 × 10⁶ m/s", "3 × 10⁸ m/s", "3 × 10⁵ m/s", "3 × 10¹⁰ m/s"],
+    "answer": 1,
+    "explanation_kn": "ನಿರ್ವಾತದಲ್ಲಿ ಬೆಳಕಿನ ವೇಗ ಸುಮಾರು 3 × 10⁸ m/s.",
+    "explanation_en": "The speed of light in vacuum is approximately 3 × 10⁸ m/s."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ನ್ಯೂಟನ್‌ನ ಮೂರನೇ ನಿಯಮವು ಯಾವುದನ್ನು ವಿವರಿಸುತ್ತದೆ?",
+    "question_en": "What does Newton's third law describe?",
+    "options_kn": ["ಜಡತ್ವ", "ಬಲ ಮತ್ತು ವೇಗೋತ್ಕರ್ಷ", "ಕ್ರಿಯೆ ಮತ್ತು ಪ್ರತಿಕ್ರಿಯೆ", "ಗುರುತ್ವಾಕರ್ಷಣೆ"],
+    "options_en": ["Inertia", "Force and acceleration", "Action and reaction", "Gravitation"],
+    "answer": 2,
+    "explanation_kn": "ಪ್ರತಿಯೊಂದು ಕ್ರಿಯೆಗೆ ಸಮಾನ ಪ್ರಮಾಣದ ಮತ್ತು ವಿರುದ್ಧ ದಿಕ್ಕಿನ ಪ್ರತಿಕ್ರಿಯೆ ಇರುತ್ತದೆ.",
+    "explanation_en": "For every action, there is an equal and opposite reaction."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ಧ್ವನಿ ಯಾವ ಮಾಧ್ಯಮದಲ್ಲಿ ಸಂಚರಿಸಲಾರದು?",
+    "question_en": "In which medium can sound not travel?",
+    "options_kn": ["ಘನ", "ದ್ರವ", "ಅನಿಲ", "ನಿರ್ವಾತ"],
+    "options_en": ["Solid", "Liquid", "Gas", "Vacuum"],
+    "answer": 3,
+    "explanation_kn": "ಧ್ವನಿಯು ಯಾಂತ್ರಿಕ ತರಂಗವಾಗಿರುವುದರಿಂದ ಸಂಚರಿಸಲು ಮಾಧ್ಯಮ ಅಗತ್ಯ. ನಿರ್ವಾತದಲ್ಲಿ ಅದು ಸಂಚರಿಸುವುದಿಲ್ಲ.",
+    "explanation_en": "Sound is a mechanical wave and requires a medium. It cannot travel through a vacuum."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ಸಸ್ಯಗಳಲ್ಲಿ ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ನಡೆಯುವ ಮುಖ್ಯ ಕೋಶಾಂಗ ಯಾವುದು?",
+    "question_en": "Which organelle is primarily responsible for photosynthesis in plants?",
+    "options_kn": ["ಮೈಟೋಕಾಂಡ್ರಿಯಾ", "ಕ್ಲೋರೋಪ್ಲಾಸ್ಟ್", "ರೈಬೋಸೋಮ್", "ಕೇಂದ್ರಕ"],
+    "options_en": ["Mitochondrion", "Chloroplast", "Ribosome", "Nucleus"],
+    "answer": 1,
+    "explanation_kn": "ಕ್ಲೋರೋಪ್ಲಾಸ್ಟ್‌ನಲ್ಲಿರುವ ಕ್ಲೋರೋಫಿಲ್ ಬೆಳಕಿನ ಶಕ್ತಿಯನ್ನು ಹೀರಿಕೊಂಡು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+    "explanation_en": "Chlorophyll in chloroplasts absorbs light energy for photosynthesis."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ಮಾನವನ ರಕ್ತದಲ್ಲಿ ಆಮ್ಲಜನಕವನ್ನು ಸಾಗಿಸುವ ವರ್ಣದ್ರವ್ಯ ಯಾವುದು?",
+    "question_en": "Which pigment transports oxygen in human blood?",
+    "options_kn": ["ಮೆಲನಿನ್", "ಹಿಮೋಗ್ಲೋಬಿನ್", "ಕ್ಲೋರೋಫಿಲ್", "ಇನ್ಸುಲಿನ್"],
+    "options_en": ["Melanin", "Haemoglobin", "Chlorophyll", "Insulin"],
+    "answer": 1,
+    "explanation_kn": "ಕೆಂಪು ರಕ್ತಕಣಗಳಲ್ಲಿರುವ ಹಿಮೋಗ್ಲೋಬಿನ್ ಆಮ್ಲಜನಕವನ್ನು ಸಾಗಿಸುತ್ತದೆ.",
+    "explanation_en": "Haemoglobin in red blood cells transports oxygen."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "pH ಮೌಲ್ಯ 7 ಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವ ದ್ರಾವಣವು ಯಾವ ಸ್ವಭಾವ ಹೊಂದಿರುತ್ತದೆ?",
+    "question_en": "A solution with pH below 7 is generally:",
+    "options_kn": ["ಆಮ್ಲೀಯ", "ಕ್ಷಾರೀಯ", "ತಟಸ್ಥ", "ಲವಣೀಯ ಮಾತ್ರ"],
+    "options_en": ["Acidic", "Basic", "Neutral", "Only saline"],
+    "answer": 0,
+    "explanation_kn": "25°C ನಲ್ಲಿ pH 7 ಕ್ಕಿಂತ ಕಡಿಮೆ ಇದ್ದರೆ ದ್ರಾವಣ ಆಮ್ಲೀಯವಾಗಿರುತ್ತದೆ.",
+    "explanation_en": "At 25°C, a solution with pH below 7 is acidic."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ನೀರಿನ ರಾಸಾಯನಿಕ ಸೂತ್ರ ಯಾವುದು?",
+    "question_en": "What is the chemical formula of water?",
+    "options_kn": ["CO₂", "H₂O", "O₂", "NaCl"],
+    "options_en": ["CO₂", "H₂O", "O₂", "NaCl"],
+    "answer": 1,
+    "explanation_kn": "ಒಂದು ನೀರಿನ ಅಣುವಿನಲ್ಲಿ ಎರಡು ಹೈಡ್ರೋಜನ್ ಪರಮಾಣುಗಳು ಮತ್ತು ಒಂದು ಆಮ್ಲಜನಕ ಪರಮಾಣು ಇರುತ್ತವೆ.",
+    "explanation_en": "A water molecule contains two hydrogen atoms and one oxygen atom."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ಆವರ್ತಕ ಕೋಷ್ಟಕದಲ್ಲಿ ಪರಮಾಣು ಸಂಖ್ಯೆಯು ಯಾವುದನ್ನು ಸೂಚಿಸುತ್ತದೆ?",
+    "question_en": "What does the atomic number represent?",
+    "options_kn": ["ನ್ಯೂಟ್ರಾನ್‌ಗಳ ಸಂಖ್ಯೆ", "ಪ್ರೋಟಾನ್‌ಗಳ ಸಂಖ್ಯೆ", "ಪ್ರೋಟಾನ್ ಮತ್ತು ನ್ಯೂಟ್ರಾನ್‌ಗಳ ಮೊತ್ತ", "ಎಲೆಕ್ಟ್ರಾನ್‌ಗಳ ದ್ರವ್ಯರಾಶಿ"],
+    "options_en": ["Number of neutrons", "Number of protons", "Sum of protons and neutrons", "Mass of electrons"],
+    "answer": 1,
+    "explanation_kn": "ಪರಮಾಣು ಸಂಖ್ಯೆಯು ಪರಮಾಣುವಿನ ಕೇಂದ್ರಕದಲ್ಲಿರುವ ಪ್ರೋಟಾನ್‌ಗಳ ಸಂಖ್ಯೆಯಾಗಿದೆ.",
+    "explanation_en": "Atomic number is the number of protons in the nucleus of an atom."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ಸಾಮಾನ್ಯ ವಾತಾವರಣದ ಒತ್ತಡದಲ್ಲಿ ಶುದ್ಧ ನೀರಿನ ಕುದಿಯುವ ಬಿಂದು ಎಷ್ಟು?",
+    "question_en": "What is the boiling point of pure water at standard atmospheric pressure?",
+    "options_kn": ["0°C", "50°C", "100°C", "150°C"],
+    "options_en": ["0°C", "50°C", "100°C", "150°C"],
+    "answer": 2,
+    "explanation_kn": "ಸಾಮಾನ್ಯ ವಾತಾವರಣದ ಒತ್ತಡದಲ್ಲಿ ಶುದ್ಧ ನೀರು 100°C ನಲ್ಲಿ ಕುದಿಯುತ್ತದೆ.",
+    "explanation_en": "Pure water boils at 100°C at standard atmospheric pressure."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ಓಮ್ ನಿಯಮದ ಗಣಿತೀಯ ರೂಪ ಯಾವುದು?",
+    "question_en": "What is the mathematical form of Ohm's law?",
+    "options_kn": ["V = IR", "P = VI", "F = ma", "Q = It"],
+    "options_en": ["V = IR", "P = VI", "F = ma", "Q = It"],
+    "answer": 0,
+    "explanation_kn": "ಸ್ಥಿರ ತಾಪಮಾನದಲ್ಲಿ ವಾಹಕದ ತುದಿಗಳ ನಡುವಿನ ವಿಭವಾಂತರವು ಅದರ ಮೂಲಕ ಹರಿಯುವ ವಿದ್ಯುತ್ ಪ್ರವಾಹಕ್ಕೆ ಅನುಪಾತದಲ್ಲಿರುತ್ತದೆ. V = IR.",
+    "explanation_en": "At constant temperature, potential difference is proportional to current. V = IR."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ವಿದ್ಯುತ್ ಶಕ್ತಿಯ SI ಏಕಮಾನ ಯಾವುದು?",
+    "question_en": "What is the SI unit of electrical energy?",
+    "options_kn": ["ವ್ಯಾಟ್", "ಜೌಲ್", "ಆಂಪಿಯರ್", "ವೋಲ್ಟ್"],
+    "options_en": ["Watt", "Joule", "Ampere", "Volt"],
+    "answer": 1,
+    "explanation_kn": "ಶಕ್ತಿಯ SI ಏಕಮಾನ ಜೌಲ್ (J). ವಿದ್ಯುತ್ ಶಕ್ತಿ = ವಿದ್ಯುತ್ ಸಾಮರ್ಥ್ಯ × ಸಮಯ.",
+    "explanation_en": "The SI unit of energy is the joule (J). Electrical energy = power × time."
+  },
+  {
+    "subject": "Science / ವಿಜ್ಞಾನ",
+    "question_kn": "ಮಾನವನ ಹೃದಯದಲ್ಲಿ ಎಷ್ಟು ಕೋಣೆಗಳಿವೆ?",
+    "question_en": "How many chambers are present in the human heart?",
+    "options_kn": ["2", "3", "4", "5"],
+    "options_en": ["
