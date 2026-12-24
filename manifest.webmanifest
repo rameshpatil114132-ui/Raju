@@ -1,0 +1,11 @@
+{
+  "name": "GPSTR Quiz App",
+  "short_name": "GPSTR Quiz",
+  "description": "Kannada and English GPSTR Mathematics and Science Mock Tests",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#173b70",
+  "orientation": "portrait"
+}
